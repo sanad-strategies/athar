@@ -1,0 +1,400 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ATHAR | Loungewear &amp; Streetwear, Suez</title>
+<meta name="robots" content="noindex, nofollow">
+<meta name="description" content="ATHAR — أثر. Loungewear and streetwear made in Suez, shipped all over Egypt. Order by DM.">
+<meta property="og:title" content="ATHAR — Made to leave a trace.">
+<meta property="og:description" content="Loungewear and streetwear from Suez. Hoodies, sweatshirts, sets and custom prints. Order by DM.">
+<meta property="og:image" content="assets/hero.jpg">
+<meta property="og:type" content="website">
+<link rel="icon" href="assets/favicon.png">
+<link rel="stylesheet" href="fonts.css">
+<style>
+:root{
+  --cream:#f4efe5; --paper:#faf7f1; --ink:#12100e; --mute:#7c756a;
+  --line:#ded5c5; --burgundy:#5b1f2b; --sand:#e6ddcd;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--cream);color:var(--ink);font:16px/1.65 Manrope,Helvetica,Arial,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+h1,h2,h3{font-family:Archivo,Helvetica,Arial,sans-serif;font-weight:800;line-height:.98;letter-spacing:-.025em;text-transform:uppercase}
+img{display:block;max-width:100%}
+a{color:inherit}
+.ar{font-family:"Noto Kufi Arabic",Tahoma,sans-serif;direction:rtl;unicode-bidi:isolate;letter-spacing:0}
+
+.demo{font-size:11px;text-align:center;padding:10px 12px;background:#e9e0cf;color:#6b6357;letter-spacing:.1em;text-transform:uppercase;border-bottom:1px solid var(--line)}
+.bar{background:var(--ink);color:var(--cream);text-align:center;font-size:11px;letter-spacing:.18em;text-transform:uppercase;padding:10px 12px;display:flex;gap:18px;justify-content:center;align-items:center;flex-wrap:wrap}
+.bar .dot{width:4px;height:4px;border-radius:50%;background:var(--cream);opacity:.5}
+
+nav{position:sticky;top:0;z-index:20;display:flex;align-items:center;justify-content:space-between;gap:20px;padding:14px 5vw;background:rgba(244,239,229,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+nav .brand{display:flex;align-items:center;gap:14px;text-decoration:none}
+nav .brand img{height:48px;width:auto}
+nav .brand span{font-size:10px;letter-spacing:.32em;text-transform:uppercase;color:var(--mute);border-left:1px solid var(--line);padding-left:14px;line-height:1.5}
+nav ul{display:flex;gap:30px;list-style:none;font-size:11px;letter-spacing:.18em;text-transform:uppercase;font-weight:600}
+nav a{text-decoration:none}
+nav ul a{position:relative;padding-bottom:3px}
+nav ul a::after{content:"";position:absolute;left:0;bottom:0;height:1px;width:0;background:var(--ink);transition:width .3s ease}
+nav ul a:hover::after{width:100%}
+
+.btn{display:inline-block;background:var(--ink);color:var(--cream);padding:15px 30px;font-size:11px;letter-spacing:.2em;text-transform:uppercase;font-weight:600;text-decoration:none;border:1px solid var(--ink);transition:background .25s,color .25s,transform .25s}
+.btn:hover{background:transparent;color:var(--ink)}
+.btn.o{background:none;color:var(--ink)}
+.btn.o:hover{background:var(--ink);color:var(--cream)}
+.btn.sm{padding:11px 20px}
+
+.hero{display:grid;grid-template-columns:1fr 1fr;min-height:min(760px,86vh);border-bottom:1px solid var(--line)}
+.hero .txt{padding:clamp(48px,6vw,96px) 5vw;display:flex;flex-direction:column;justify-content:center;gap:26px}
+.eyebrow{font-size:11px;letter-spacing:.26em;text-transform:uppercase;color:var(--mute);font-weight:600;display:flex;align-items:center;gap:12px}
+.eyebrow::before{content:"";width:34px;height:1px;background:var(--mute);display:inline-block}
+.hero h1{font-size:clamp(46px,6.4vw,90px)}
+.hero .arline{font-size:clamp(18px,2.1vw,26px);color:var(--burgundy);line-height:1.9}
+.hero p{max-width:430px;color:#4a453d;font-size:17px}
+.hero .acts{display:flex;gap:12px;flex-wrap:wrap;margin-top:6px}
+.hero .pic{position:relative;overflow:hidden;background:#d9d2c4}
+.hero .pic img{width:100%;height:100%;object-fit:cover;object-position:50% 28%;transform:scale(1.06);will-change:transform}
+.hero .tag{position:absolute;left:0;bottom:0;background:var(--cream);padding:12px 18px;font-size:10px;letter-spacing:.22em;text-transform:uppercase;color:var(--mute)}
+
+.marquee{border-bottom:1px solid var(--line);background:var(--paper);overflow:hidden;padding:16px 0}
+.marquee div{display:flex;gap:44px;width:max-content;animation:slide 34s linear infinite;white-space:nowrap}
+.marquee span{font-family:Archivo,sans-serif;font-weight:800;font-size:13px;letter-spacing:.28em;text-transform:uppercase;color:#8d8579}
+.marquee span em{font-family:"Noto Kufi Arabic",Tahoma,sans-serif;font-style:normal;letter-spacing:0;color:var(--burgundy)}
+@keyframes slide{to{transform:translateX(-50%)}}
+
+.sec{padding:clamp(64px,8vw,110px) 5vw}
+.head{display:flex;justify-content:space-between;align-items:flex-end;gap:32px;margin-bottom:46px;flex-wrap:wrap}
+.head h2{font-size:clamp(32px,4.4vw,58px);max-width:16ch}
+.head p{color:var(--mute);max-width:330px;font-size:15px}
+
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:26px}
+.card{background:var(--paper);border:1px solid var(--line);display:flex;flex-direction:column}
+.card .im{overflow:hidden;aspect-ratio:4/5;background:#e7e0d3}
+.card .im img{width:100%;height:100%;object-fit:cover;object-position:50% 22%;transition:transform .8s cubic-bezier(.2,.7,.2,1)}
+.card:hover .im img{transform:scale(1.045)}
+.card .body{padding:20px 20px 22px;display:flex;flex-direction:column;gap:8px;flex:1}
+.card h3{font-size:17px;letter-spacing:-.01em}
+.card .meta{font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--mute)}
+.card .note{font-size:14px;color:#575147;flex:1}
+.card .order{margin-top:12px;font-size:11px;letter-spacing:.18em;text-transform:uppercase;font-weight:600;text-decoration:none;border-bottom:1px solid var(--ink);align-self:flex-start;padding-bottom:3px}
+.card .order:hover{color:var(--burgundy);border-color:var(--burgundy)}
+
+.story{display:grid;grid-template-columns:1fr 1fr;background:var(--ink);color:var(--cream)}
+.story .im{position:relative;min-height:520px;overflow:hidden}
+.story .im img{width:100%;height:100%;object-fit:cover;object-position:50% 40%}
+.story .txt{padding:clamp(48px,6vw,96px) 5vw;display:flex;flex-direction:column;justify-content:center;gap:22px}
+.story .eyebrow{color:#a49b8c}.story .eyebrow::before{background:#a49b8c}
+.story h2{font-size:clamp(30px,3.8vw,50px)}
+.story p{color:#c6beb1;font-size:16.5px;max-width:44ch}
+.story .pull{color:var(--cream);font-size:clamp(17px,1.8vw,22px);line-height:2;max-width:36ch}
+.story .trans{font-size:11px;letter-spacing:.24em;text-transform:uppercase;color:#a49b8c;margin-top:-8px}
+.story .btn{background:var(--cream);color:var(--ink);border-color:var(--cream);align-self:flex-start;margin-top:10px}
+.story .btn:hover{background:transparent;color:var(--cream)}
+
+.band{display:grid;grid-template-columns:1fr 1fr;background:var(--burgundy);color:var(--cream)}
+.band .im{overflow:hidden;min-height:clamp(320px,44vw,520px)}
+.band .im img{width:100%;height:100%;object-fit:cover;object-position:50% 45%}
+.band .q{text-align:center;padding:60px 5vw;display:flex;flex-direction:column;gap:18px;align-items:center;justify-content:center}
+.band .q .ar{font-size:clamp(34px,4.6vw,58px);line-height:1.6}
+.band .q .entry{display:flex;align-items:baseline;gap:10px;font-size:15px;color:#e3cfd2}
+.band .q .entry b{font-family:Archivo,sans-serif;font-weight:800;font-size:22px;letter-spacing:-.01em;color:var(--cream)}
+.band .q .entry span{letter-spacing:.04em}
+.band .q .entry i{font-style:italic}
+.band .q p{font-size:clamp(16px,1.7vw,21px);line-height:1.6;color:var(--cream)}
+
+.custom{background:var(--paper);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.shots{display:grid;grid-template-columns:1.2fr 1fr 1fr;gap:22px;margin-top:8px}
+.shots figure{display:flex;flex-direction:column}
+.shots .ph{overflow:hidden;background:#e7e0d3;aspect-ratio:3/4}
+.shots img{display:block;width:100%;height:100%;object-fit:cover;object-position:50% 28%;transition:transform .9s cubic-bezier(.2,.7,.2,1)}
+.shots figure:hover img{transform:scale(1.04)}
+.shots figcaption{font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--mute);padding:12px 2px 0}
+
+.statement{text-align:center;padding:clamp(70px,10vw,140px) 5vw;background:var(--cream)}
+.statement .ar{font-size:clamp(44px,9vw,132px);line-height:1.5;color:var(--ink)}
+.statement p{font-family:Archivo,sans-serif;font-weight:800;text-transform:uppercase;font-size:clamp(18px,2.4vw,30px);letter-spacing:.02em;margin-top:8px;color:var(--burgundy)}
+.statement hr{width:56px;height:1px;background:var(--line);border:0;margin:34px auto 0}
+
+.trust{display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid var(--line);border-bottom:1px solid var(--line);background:var(--paper)}
+.trust div{padding:32px 26px;border-right:1px solid var(--line)}
+.trust div:last-child{border-right:0}
+.trust b{display:block;font-size:11px;letter-spacing:.2em;text-transform:uppercase;margin-bottom:6px}
+.trust span{color:var(--mute);font-size:14px}
+
+.cta{background:var(--burgundy);color:var(--cream);text-align:center;padding:clamp(70px,9vw,120px) 5vw}
+.cta h2{font-size:clamp(36px,5.4vw,72px)}
+.cta p{color:#e3cfd2;max-width:46ch;margin:18px auto 34px;font-size:16px}
+.cta .btn{background:var(--cream);color:var(--burgundy);border-color:var(--cream)}
+.cta .btn:hover{background:transparent;color:var(--cream)}
+.cta .handle{display:block;margin-top:20px;font-size:11px;letter-spacing:.24em;text-transform:uppercase;color:#e3cfd2}
+
+footer{border-top:1px solid var(--line);padding:30px 5vw;display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;font-size:13px;color:var(--mute);background:var(--cream)}
+footer a{text-decoration:none;border-bottom:1px solid var(--line)}
+.disclosure{background:#e9e0cf;border-top:1px solid var(--line);padding:22px 5vw;font-size:12px;line-height:1.7;color:#6b6357;text-align:center}
+.disclosure b{letter-spacing:.14em;text-transform:uppercase;font-size:10.5px}
+
+.reveal{opacity:0;transform:translateY(22px);transition:opacity .8s ease,transform .8s cubic-bezier(.2,.7,.2,1)}
+.reveal.in{opacity:1;transform:none}
+
+@media (prefers-reduced-motion:reduce){
+  .marquee div{animation:none}
+  .reveal{opacity:1;transform:none;transition:none}
+  .hero .pic img{transform:none}
+  html{scroll-behavior:auto}
+}
+@media(max-width:960px){
+  .grid{grid-template-columns:repeat(2,1fr)}
+  .shots{grid-template-columns:1fr 1fr}
+  .shots figure:first-child{grid-column:1/-1}
+  .trust{grid-template-columns:1fr 1fr}
+  .trust div:nth-child(2){border-right:0}
+  .trust div:nth-child(1),.trust div:nth-child(2){border-bottom:1px solid var(--line)}
+  nav ul{display:none}
+}
+@media(max-width:760px){
+  nav{padding:10px 4vw;gap:10px}
+  nav .brand span{display:none}
+  nav .brand img{height:40px}
+  nav .btn.sm{padding:11px 14px;font-size:10px;letter-spacing:.14em;white-space:nowrap}
+  .bar{gap:10px;font-size:10px;letter-spacing:.12em;padding:9px 10px}
+  .bar .dot{display:none}
+  .band{grid-template-columns:1fr}
+  .band .im{min-height:300px}
+  .hero{grid-template-columns:1fr;min-height:0}
+  .hero .pic{order:-1;min-height:62vh}
+  .hero .txt{padding:44px 6vw 56px}
+  .story{grid-template-columns:1fr}
+  .story .im{min-height:380px}
+  .grid{grid-template-columns:1fr}
+  .shots{grid-template-columns:1fr}
+  .sec{padding:56px 6vw}
+  .head{gap:16px}
+}
+</style>
+</head>
+<body>
+
+<div class="demo">Design concept by Sanad Strategies &middot; not live</div>
+
+<div class="bar">
+  <span>Shipping all over Egypt</span><span class="dot"></span>
+  <span class="ar">شحن لكل محافظات مصر</span><span class="dot"></span>
+  <span>Order by DM</span>
+</div>
+
+<nav>
+  <a class="brand" href="#top">
+    <img src="assets/logo.png" alt="ATHAR — أثر">
+    <span>ATHAR<br>Clothing brand</span>
+  </a>
+  <ul>
+    <li><a href="#shop">Shop</a></li>
+    <li><a href="#story">Story</a></li>
+    <li><a href="#custom">Custom</a></li>
+    <li><a href="#info">Info</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+  <a class="btn sm" href="#shop">Shop the pieces</a>
+</nav>
+
+<section class="hero" id="top">
+  <div class="txt">
+    <span class="eyebrow">ATHAR &middot; Suez, Egypt</span>
+    <h1>Made to<br>leave a<br>trace.</h1>
+    <p class="ar arline">صُنِع ليترك أثرًا</p>
+    <p>Loungewear and streetwear from Suez. Hoodies, sweatshirts and sets in 100% cotton sponge, carrying the أثر mark in Arabic. Small runs, shipped anywhere in Egypt.</p>
+    <div class="acts">
+      <a class="btn" href="#shop">Shop the collection</a>
+      <a class="btn o" href="#custom">Custom designs</a>
+    </div>
+  </div>
+  <div class="pic">
+    <img src="assets/hero.jpg" alt="ATHAR black hoodie with the أثر mark, photographed on the Suez waterfront at sunset" fetchpriority="high">
+    <span class="tag">ATHAR Hoodie &middot; Black</span>
+  </div>
+</section>
+
+<div class="marquee" aria-hidden="true">
+  <div>
+    <span><em>أثر</em></span><span>ATHAR</span><span>Made to leave a trace</span><span>Suez &middot; Egypt</span><span>Shipping all over Egypt</span><span>Order by DM</span>
+    <span><em>أثر</em></span><span>ATHAR</span><span>Made to leave a trace</span><span>Suez &middot; Egypt</span><span>Shipping all over Egypt</span><span>Order by DM</span>
+  </div>
+</div>
+
+<section class="sec" id="shop">
+  <div class="head reveal">
+    <div>
+      <span class="eyebrow">The collection</span>
+      <h2 style="margin-top:14px">Pieces that carry the mark.</h2>
+    </div>
+    <p>Sizes, colours and prices are on DM. Send a message with the piece you want and your size.</p>
+  </div>
+
+  <div class="grid">
+    <article class="card reveal">
+      <div class="im"><img src="assets/hoodie-black.jpg" alt="Back of the black ATHAR hoodie with a large white print"></div>
+      <div class="body">
+        <h3>ATHAR Hoodie</h3>
+        <div class="meta">Black</div>
+        <p class="note">The signature hoodie. أثر mark on the chest, large print across the back.</p>
+        <a class="order" href="#contact">Order by DM</a>
+      </div>
+    </article>
+
+    <article class="card reveal">
+      <div class="im"><img src="assets/hoodie-burgundy.jpg" alt="Burgundy ATHAR hoodie worn on the waterfront"></div>
+      <div class="body">
+        <h3>ATHAR Hoodie</h3>
+        <div class="meta">Burgundy</div>
+        <p class="note">Deep burgundy fleece with the أثر mark embroidered on the chest.</p>
+        <a class="order" href="#contact">Order by DM</a>
+      </div>
+    </article>
+
+    <article class="card reveal">
+      <div class="im"><img src="assets/crew-cream.jpg" alt="Cream ATHAR crewneck sweatshirt with chest print"></div>
+      <div class="body">
+        <h3>Crewneck</h3>
+        <div class="meta">Cream</div>
+        <p class="note">100% cotton sponge crewneck with the أثر chest print. The everyday piece.</p>
+        <a class="order" href="#contact">Order by DM</a>
+      </div>
+    </article>
+
+    <article class="card reveal">
+      <div class="im"><img src="assets/pants-cream.jpg" alt="Cream ATHAR sweatpants"></div>
+      <div class="body">
+        <h3>Sweatpants</h3>
+        <div class="meta">Cream</div>
+        <p class="note">Relaxed sweatpants with a drawstring waist. Made to wear with the cream crewneck.</p>
+        <a class="order" href="#contact">Order by DM</a>
+      </div>
+    </article>
+
+    <article class="card reveal">
+      <div class="im"><img src="assets/pants-mocha.jpg" alt="Mocha ATHAR sweatpants"></div>
+      <div class="body">
+        <h3>Sweatpants</h3>
+        <div class="meta">Mocha</div>
+        <p class="note">Warm mocha sweatpants, soft cotton sponge, straight leg.</p>
+        <a class="order" href="#contact">Order by DM</a>
+      </div>
+    </article>
+
+    <article class="card reveal">
+      <div class="im"><img src="assets/sweat-purple.jpg" alt="Purple ATHAR sweatshirt with cream sweatpants"></div>
+      <div class="body">
+        <h3>Crewneck</h3>
+        <div class="meta">Purple</div>
+        <p class="note">Purple crewneck with the أثر print, styled with the cream set.</p>
+        <a class="order" href="#contact">Order by DM</a>
+      </div>
+    </article>
+  </div>
+</section>
+
+<section class="story" id="story">
+  <div class="im"><img src="assets/story.jpg" alt="Two friends in ATHAR hoodies by the sea at sunset in Suez"></div>
+  <div class="txt reveal">
+    <span class="eyebrow">The story</span>
+    <h2>Made in Suez.<br>Worn everywhere.</h2>
+    <p>ATHAR means trace — the mark a thing leaves behind. It started in Suez with a small run of hoodies carrying the mark in Arabic, and it still works the same way: orders come in by DM, get put together by hand, and go out to every governorate in Egypt.</p>
+    <p class="pull ar">لَمْ يُصْنَعْ لِيَتَلَاشَى.. صُنِعَ لِيَتْرُكَ أَثَرًا</p>
+    <p class="trans">Not made to fade. Made to leave a trace.</p>
+    <a class="btn" href="#contact">Say hello</a>
+  </div>
+</section>
+
+<div class="band">
+  <div class="im"><img src="assets/band.jpg" alt="ATHAR sweatshirt printed with the dictionary definition of أثر"></div>
+  <div class="q def">
+    <span class="ar">أثر</span>
+    <div class="entry"><b>athar</b> <span>[a&theta;ar]</span> <i>noun</i></div>
+    <p>the mark you leave,<br>not just on places,<br>but on people&rsquo;s hearts.</p>
+  </div>
+</div>
+
+<section class="sec custom" id="custom">
+  <div class="head reveal">
+    <div>
+      <span class="eyebrow">Custom</span>
+      <h2 style="margin-top:14px">Your design,<br>made real.</h2>
+    </div>
+    <p>Any design, name or date you want, made to order. Send a reference or an idea in DM and ATHAR makes it in your colours and size.</p>
+  </div>
+  <div class="shots">
+    <figure class="reveal"><div class="ph"><img src="assets/custom-pink.jpg" alt="Pink ATHAR hoodie with an 'IT IS WHAT IT IS' back print"></div><figcaption>Custom print &middot; Pink</figcaption></figure>
+    <figure class="reveal"><div class="ph"><img src="assets/custom-duo.jpg" alt="Two people in matching pink ATHAR hoodies"></div><figcaption>Matching sets &middot; For two</figcaption></figure>
+    <figure class="reveal"><div class="ph"><img src="assets/custom-back.jpg" alt="Cream sweatshirt with a framed custom back print"></div><figcaption>Custom back print &middot; Cream</figcaption></figure>
+  </div>
+</section>
+
+<section class="statement">
+  <span class="ar">اِصْنَعْ أَثَرَكَ</span>
+  <p>Make your mark</p>
+  <hr>
+</section>
+
+<section class="trust" id="info">
+  <div><b>Shipping all over Egypt</b><span>Every governorate, door to door.</span></div>
+  <div><b>Order by DM</b><span>Sizes, colours and prices on Instagram.</span></div>
+  <div><b>Custom designs</b><span>Names, dates, prints, made to order.</span></div>
+  <div><b>Matching sets</b><span>Pieces cut to be worn together.</span></div>
+</section>
+
+<section class="cta" id="contact">
+  <h2>Leave your mark.</h2>
+  <p>Message @athar.egy_a on Instagram to order, ask about sizes and colours, or start a custom piece.</p>
+  <a class="btn" href="https://www.instagram.com/athar.egy_a/" target="_blank" rel="noopener">DM @athar.egy_a</a>
+  <span class="handle">@athar.egy_a &middot; Suez, Egypt</span>
+</section>
+
+<footer>
+  <span>&copy; 2026 ATHAR &middot; Loungewear &amp; Streetwear &middot; Suez</span>
+  <span><a href="https://www.instagram.com/athar.egy_a/" target="_blank" rel="noopener">@athar.egy_a</a></span>
+</footer>
+
+<div class="disclosure">
+  <b>Design concept &middot; not live</b><br>
+  This page is a design concept prepared by Sanad Strategies for ATHAR. It is not an official ATHAR website, nothing on it is for sale, and all photography belongs to ATHAR. No affiliation or endorsement is implied.
+</div>
+
+<script>
+(function(){
+  var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var items = document.querySelectorAll('.reveal');
+  if (reduce || !('IntersectionObserver' in window)) {
+    items.forEach(function(el){ el.classList.add('in'); });
+  } else {
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(e){
+        if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); }
+      });
+    }, { threshold: 0.14, rootMargin: '0px 0px -8% 0px' });
+    items.forEach(function(el, i){ el.style.transitionDelay = (i % 3) * 70 + 'ms'; io.observe(el); });
+    // fail-safe: never leave content invisible if the observer does not fire
+    setTimeout(function(){ items.forEach(function(el){ el.classList.add('in'); }); }, 1800);
+  }
+
+  var heroImg = document.querySelector('.hero .pic img');
+  if (heroImg && !reduce) {
+    var ticking = false;
+    var onScroll = function(){
+      if (ticking) return;
+      ticking = true;
+      requestAnimationFrame(function(){
+        var y = window.scrollY;
+        if (y < window.innerHeight * 1.2) {
+          heroImg.style.transform = 'scale(1.06) translateY(' + (y * 0.06) + 'px)';
+        }
+        ticking = false;
+      });
+    };
+    window.addEventListener('scroll', onScroll, { passive: true });
+    onScroll();
+  }
+})();
+</script>
+</body>
+</html>
